@@ -1,6 +1,6 @@
-# PULP theme documentation
+# Blare theme documentation
 
-PULP is a bold, colourful Online Store 2.0 theme for fashion, footwear and accessories brands: big type, sticker-style details, scrolling marquees and a gap-free product grid. It needs no apps and no code. Everything is edited in the Shopify theme editor.
+Blare is a bold, colourful Online Store 2.0 theme for fashion, footwear and accessories brands: big type, sticker-style details, scrolling marquees and a gap-free product grid. It needs no apps and no code. Everything is edited in the Shopify theme editor.
 
 **Version 1.0.0 · Requires Online Store 2.0**
 

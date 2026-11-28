@@ -2,11 +2,11 @@
 
 ## General
 
-**Does PULP need any apps?**
+**Does Blare need any apps?**
 No. Everything works out of the box.
 
 **Can I add sections to every page?**
-Yes. PULP is an Online Store 2.0 theme, so the homepage and the main page templates are built from sections you can add, remove and reorder.
+Yes. Blare is an Online Store 2.0 theme, so the homepage and the main page templates are built from sections you can add, remove and reorder.
 
 **How do I update the theme?**
 Install the new version from the theme library, then copy your settings across, or duplicate your current theme and compare the two. Your products, collections, pages and menus are never touched by a theme update.

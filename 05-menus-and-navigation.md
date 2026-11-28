@@ -6,12 +6,13 @@ Menus are managed in **Content → Menus**. After you change a menu, the header 
 
 The header uses a menu called **Main menu** by default. You can pick a different one in the **Header** section settings.
 
-PULP supports **one level of dropdown**:
+Blare supports **two levels of dropdown** (a dropdown, and a fly-out inside it):
 
 1. Open **Content → Menus → Main menu**.
 2. Add your top-level items, for example *Shop*, *Lookbook*, *About*.
 3. To make a dropdown, add items under *Shop* (for example *New in*, *Kicks*, *Sale*). Drag an item to the right to nest it under the item above.
-4. The top-level item can link to a page of its own. A good choice for *Shop* is **All products** (`/collections/all`).
+4. For a second level, nest an item under a dropdown item the same way.
+5. The top-level item can link to a page of its own. A good choice for *Shop* is **All products** (`/collections/all`).
 
 On phones the same menu opens as a full-screen menu, with the dropdown items shown as small pills under their parent.
 

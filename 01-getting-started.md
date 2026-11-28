@@ -3,12 +3,12 @@
 ## Install the theme
 
 1. In your Shopify admin go to **Online Store → Themes**.
-2. Find PULP in your theme library. If you have the zip file, use **Add theme → Upload zip file** instead.
+2. Find Blare in your theme library. If you have the zip file, use **Add theme → Upload zip file** instead.
 3. Click **Customize** to open the theme editor. Your live store is not changed until you publish.
 
 ## Preview before you publish
 
-Open the theme menu (**…**) next to PULP and choose **Preview**. You can share the preview link with a teammate. When everything looks right, click **Publish**.
+Open the theme menu (**…**) next to Blare and choose **Preview**. You can share the preview link with a teammate. When everything looks right, click **Publish**.
 
 ## First-time setup checklist (about 15 minutes)
 

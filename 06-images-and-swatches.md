@@ -15,13 +15,13 @@ Use JPG for photos. Shopify automatically resizes images for each screen, so upl
 
 ## The photo fallback
 
-Empty image slots (a hero without a photo, an editorial block, a collection tile) never show a blank box. When **Fill empty image slots with product photos** is on (**Theme settings → Images**), PULP borrows photos from your products, or from the collection you choose. If there are no products yet, it shows a neutral placeholder. Add your own photo to any slot and it replaces the fallback immediately.
+Empty image slots (a hero without a photo, an editorial block, a collection tile) never show a blank box. When **Fill empty image slots with product photos** is on (**Theme settings → Images**), Blare borrows photos from your products, or from the collection you choose. If there are no products yet, it shows a neutral placeholder. Add your own photo to any slot and it replaces the fallback immediately.
 
 ## Colour swatches
 
 Round colour swatches appear on product cards and on the product page for any option named **Color** or **Colour**.
 
-**Option 1: Shopify's Color option (recommended).** When you add options to a product, choose the **Color** option from the list. Shopify stores a real colour for each value and PULP uses it.
+**Option 1: Shopify's Color option (recommended).** When you add options to a product, choose the **Color** option from the list. Shopify stores a real colour for each value and Blare uses it.
 
 **Option 2: Your own colour names.** Create a custom option called *Color* and type colour names. The swatch is drawn from the name, so use standard colour words such as *Black*, *White*, *Pink*, *Lime*, *Blue* or *Beige*. A name that is not a recognised colour (for example *Midnight haze*) shows a blank swatch.
 
