@@ -19,4 +19,4 @@ PULP is a bold, colourful Online Store 2.0 theme for fashion, footwear and acces
 
 ## Need help?
 
-Use the support form: **[add your support page link]**. Please include your store link and a short description or screenshot. We reply within one business day.
+Use the support form: **https://tally.so/r/EqWMqA**. Please include your store link and a short description or screenshot. We reply within one business day.

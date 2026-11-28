@@ -55,4 +55,4 @@ Add a **Compare-at price** that is higher than the price on the variant.
 
 ## Support
 
-Still stuck? Use the support form: **[add your support page link]**.
+Still stuck? Use the support form: **https://tally.so/r/EqWMqA**.
