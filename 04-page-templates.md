@@ -11,21 +11,40 @@ Related products shown under the product page.
 | Setting | Type | Default | Notes |
 |---|---|---|---|
 | Heading | Text | You might also like |  |
-| Products to show | Slider | 8 (2–10) |  |
+| Products to show | Slider | 8 | Anywhere from 2 to 10 |
+| Recommendation type | Choice | Related products | Or Complementary products |
+
+Related products are picked by Shopify and start showing once you've had some sales. Complementary products are the ones you choose yourself in Search and Discovery, Shopify's free app. If there's nothing to show, the section quietly hides itself.
 
 
 ## Product
 
-The product page: gallery, options, add to bag, and content blocks.
+The product page, with its gallery, options, add to bag button and everything around them. The gallery handles photos, videos and 3D models.
 
-**Settings**
+The page is now built entirely from blocks, so you can add, remove and drag every part around. The old section settings moved into the blocks below. Apps can add their own blocks here too.
+
+**Title, Price, Variant picker and Pickup availability** have no settings. Title shows the product name. Price shows the price, a sale badge and a tax note when tax is included. Variant picker shows the option buttons and colour swatches. Pickup availability shows store pickup info when you offer local pickup.
+
+**Block: Vendor and rating**
+
+| Setting | Type | Default | Notes |
+|---|---|---|---|
+| Show rating | On/off | On | Needs a reviews app |
+
+**Block: Inventory status**
+
+| Setting | Type | Default | Notes |
+|---|---|---|---|
+| In stock text | Text | In stock |  |
+| Show low stock count at or below | Slider | 5 | Anywhere from 1 to 20. Only works when the variant tracks inventory. |
+
+**Block: Buy buttons**
 
 | Setting | Type | Default | Notes |
 |---|---|---|---|
 | Show dynamic checkout buttons | On/off | On |  |
-| Show stock line | On/off | On |  |
-| In-stock text | Text | In stock, ships within 24h |  |
-| Show "only X left" at or below | Slider | 5 (1–20) | Needs inventory tracking on the variant. |
+
+This block also shows subscription options when a product has them, and the recipient form on gift cards.
 
 **Block: Trust icons**
 
@@ -35,18 +54,14 @@ The product page: gallery, options, add to bag, and content blocks.
 | Returns text | Text | Free 30-day returns |  |
 | Payment text | Text | Secure checkout |  |
 
-**Block: Highlights**
+**Block: Highlight** (up to 3 blocks)
 
 | Setting | Type | Default | Notes |
 |---|---|---|---|
-| Icon 1 | Choice | Spark, Leaf (default), Truck, Return, Lock, Tick, Ruler, Star |  |
-| Text 1 | Text | Organic cotton |  |
-| Icon 2 | Choice | Spark (default), Leaf, Truck, Return, Lock, Tick, Ruler, Star |  |
-| Text 2 | Text | Fade-proof dye |  |
-| Icon 3 | Choice | Spark, Leaf, Truck, Return, Lock, Tick (default), Ruler, Star |  |
-| Text 3 | Text | Numbered run |  |
+| Icon | Choice | Leaf |  |
+| Text | Text | Organic cotton |  |
 
-**Block: Fit & facts**
+**Block: Fit and facts**
 
 | Setting | Type | Default | Notes |
 |---|---|---|---|
@@ -68,8 +83,8 @@ The product page: gallery, options, add to bag, and content blocks.
 
 | Setting | Type | Default | Notes |
 |---|---|---|---|
-| Title | Text | Shipping & returns |  |
-| Content | Rich text | <p>Free shipping over $75. 30-day returns, no questions asked.</p> |  |
+| Title | Text | Shipping and returns |  |
+| Content | Rich text | Free shipping over $75. 30-day returns, no questions asked. |  |
 
 **Block: Complete the fit**
 
@@ -77,15 +92,21 @@ The product page: gallery, options, add to bag, and content blocks.
 |---|---|---|---|
 | Heading | Text | Complete the fit |  |
 | Collection to pull from | Collection |  |  |
-| Products | Slider | 2 (1–4) |  |
+| Products | Slider | 2 | Up to 4 |
 
 **Block: Size guide**
 
 | Setting | Type | Default | Notes |
 |---|---|---|---|
 | Link label | Text | Size guide |  |
-| Page with the size chart | Page |  | Or use the content below. |
-| Content | Rich text | <p>Relaxed fit. If you are between sizes, size down for a closer fit.</p><p><strong>Chest (cm):</strong> XS 96 · S 102 · M 108 · L 114 · XL 120</p><p><strong>Length (cm):</strong> XS 66 · S 68 · M 70 · L 72 · XL 74</p><p><strong>Shoes (EU):</strong> 7 = 40 · 8 = 41 · 9 = 42.5 · 10 = 44 · 11 = 45</p> |  |
+| Page with the size chart | Page |  | Or use the content below |
+| Content | Rich text | A relaxed fit size chart for chest, length and shoe sizes |  |
+
+**Block: Custom Liquid**
+
+| Setting | Type | Default | Notes |
+|---|---|---|---|
+| Custom Liquid | Liquid |  | For app snippets or other Liquid code |
 
 
 ## Collection page
@@ -135,10 +156,25 @@ The blog listing.
 
 A single blog post.
 
+Comments show up under the post once you turn them on for the blog. Head to **Online Store → Blog posts → Manage blogs**, open the blog and pick a comment setting. If you approve comments first, people see a short note saying so after they post.
+
 
 ## Page
 
 A standard page (About, Contact, policies).
+
+
+## Contact
+
+A page with a contact form. To use it, give any page the contact template.
+
+**Settings**
+
+| Setting | Type | Default | Notes |
+|---|---|---|---|
+| Button label | Text | Send message |  |
+| Success message | Text | Thanks for reaching out. We will reply within one business day. | What people see after they send it |
+| Show phone number field | On/off | Off |  |
 
 
 ## Search results
@@ -153,7 +189,13 @@ The “page not found” screen.
 
 ## Collection list
 
-The list of all collections.
+All your collections on one page, now with page numbers.
+
+**Settings**
+
+| Setting | Type | Default | Notes |
+|---|---|---|---|
+| Collections per page | Slider | 24 | Anywhere from 8 to 48 |
 
 ---
 

@@ -17,6 +17,14 @@ Use JPG for photos. Shopify automatically resizes images for each screen, so upl
 
 Empty image slots (a hero without a photo, an editorial block, a collection tile) never show a blank box. When **Fill empty image slots with product photos** is on (**Theme settings → Images**), Blare borrows photos from your products, or from the collection you choose. If there are no products yet, it shows a neutral placeholder. Add your own photo to any slot and it replaces the fallback immediately.
 
+## Focal points
+
+Blare crops photos to fit different shapes, and it keeps your focal point in view when it does. To set one, open the image in your Shopify admin, choose **Edit → Focal point** and click the part that matters. Blare uses it everywhere that photo gets cropped, from the hero down to product cards.
+
+## Videos and 3D models
+
+The product gallery and the Featured product section can show videos and 3D models, not just photos. Add them to the product's media in your Shopify admin, the same way you'd add a photo.
+
 ## Colour swatches
 
 Round colour swatches appear on product cards and on the product page for any option named **Color** or **Colour**.

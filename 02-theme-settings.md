@@ -4,21 +4,30 @@ Open the theme editor and click the **gear icon** on the left to reach Theme set
 
 ## Colors
 
+Every accent now comes with its own text colour, so words sitting on an accent stay easy to read.
+
 | Setting | Type | Default | Notes |
 |---|---|---|---|
-| Paper (background) | Colour | #F4EFE6 | |
-| Ink (text + borders) | Colour | #111111 | |
-| Accent 1 (primary buttons, highlights) | Colour | #D7FF3A | |
+| Paper | Colour | #F4EFE6 | Your background |
+| Ink | Colour | #111111 | Text and borders |
+| Accent 1 | Colour | #D7FF3A | Main buttons and highlights |
+| Accent 1 text | Colour | #111111 | Text on Accent 1 |
 | Accent 2 | Colour | #FF4FA3 | |
+| Accent 2 text | Colour | #111111 | Text on Accent 2 |
 | Accent 3 | Colour | #2B3BFF | |
+| Accent 3 text | Colour | #F4EFE6 | Text on Accent 3 |
 | Accent 4 | Colour | #FF6A2B | |
+| Accent 4 text | Colour | #111111 | Text on Accent 4 |
 
 ## Typography
 
 | Setting | Type | Default | Notes |
 |---|---|---|---|
-| Headline font | Font | Archivo ExtraBold | Any font from Shopify's font library |
-| Headline size | Slider | 100 (80–130%) | |
+| Headline font | Font | Archivo Bold | |
+| Body font | Font | Helvetica | New in 1.0.1 |
+| Headline size | Slider | 100% | Anywhere from 80% to 130% |
+
+Both fonts now come from Shopify's font library, so they load fast. Bold and italic come along automatically.
 
 ## Style
 
@@ -43,6 +52,12 @@ Open the theme editor and click the **gear icon** on the left to reach Theme set
 |---|---|---|---|
 | Fill empty image slots with product photos | On/off | On | See [Images and colour swatches](06-images-and-swatches.md) |
 | Collection to borrow photos from | Collection | | Defaults to all products |
+
+## Customer account
+
+| Setting | Type | Default | Notes |
+|---|---|---|---|
+| Account menu | Menu | Customer account main menu | The links in the account menu that opens from the header |
 
 ## Social media
 
@@ -75,9 +90,11 @@ Text needs enough contrast to be readable. These are the contrast ratios of the 
 
 If you change the accent colours, check any text that sits on them with a free contrast checker.
 
+Changed an accent? Check that its text colour still stands out against it. Dark text on light accents and light text on dark ones is the safe bet.
+
 ## Notes
 
-- **Headline font** comes from Shopify's font library, so it loads quickly from Shopify's own servers. Body text uses a clean system font.
+- **Headline and body fonts** both come from Shopify's font library, so they load quickly from Shopify's own servers.
 - **Free shipping bar:** enter the threshold in your store currency, or leave it empty to hide the bar.
 
 Related: [Sections reference](03-sections-reference.md) · [FAQ](07-faq.md)

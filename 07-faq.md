@@ -34,7 +34,10 @@ You have not chosen a collection or photo for it yet. Choose one in that section
 You can choose any font in Shopify's font library under Theme settings → Typography.
 
 **How do I change the fixed text built into the theme (for example "Add to bag")?**
-Go to **Online Store → Themes → … → Edit default theme content**. All fixed text lives there and can be translated under **Settings → Languages**.
+Open **Online Store → Themes**, click the three dots next to Blare and pick **Edit default theme content**. Search for the words and type your own. There's more on this in [Getting started](01-getting-started.md#changing-theme-text-and-languages).
+
+**Can I turn on blog comments?**
+Yep. Go to **Online Store → Blog posts → Manage blogs**, open the blog and pick a comment setting. Comments then show up under each post.
 
 ## Products and cart
 
@@ -53,6 +56,32 @@ Enter an amount under Theme settings → Cart → Free shipping progress bar thr
 **The sale badge does not show.**
 Add a **Compare-at price** that is higher than the price on the variant.
 
+**My product recommendations section is empty.**
+Give it time. Related products only show up once Shopify has some sales to work with, and complementary products need you to set them up in Search and Discovery first. Until there's something to show, the section stays hidden.
+
+**My star ratings don't show.**
+Blare reads ratings from Shopify's standard review fields, so you need a reviews app that fills them in. Shopify Product Reviews, Judge.me, Okendo and Yotpo all do. Products without reviews won't show stars.
+
+**A photo is cropped in the wrong place.**
+Set a focal point on it in your Shopify admin. See [Focal points](06-images-and-swatches.md#focal-points).
+
 ## Support
+
+We reply within one business day. It really helps if you send your store address, like your-store.myshopify.com, a quick description of what's wrong, and a screenshot if you have one.
+
+**Happy to help with**
+
+1. Installing and setting up Blare
+2. Questions about settings, sections and blocks
+3. Bugs in Blare's own code, which we fix in an update
+
+**Not something we can help with**
+
+1. Custom code, or problems caused by editing the theme code
+2. Apps from other developers, or code an app added
+3. Store setup outside the theme, like payments, shipping or domains. Shopify Support is the place for those.
+4. Design work or custom development
+
+Anyone with a Blare licence gets support, and updates are always free.
 
 Still stuck? Use the support form: **https://tally.so/r/EqWMqA**.

@@ -48,7 +48,7 @@ Full-width photo with headline, stickers, two buttons and a round badge. Normall
 | Image focus (horizontal) | Slider | 50 (0–100%) |  |
 | Image focus (vertical) | Slider | 30 (0–100%) |  |
 | Heading | Text | Wear the [loud] stuff | Wrap words in [square brackets] to highlight them. |
-| Social proof line | Text | 4.9 from 12,000+ reviews | Shown above the heading with avatar faces and stars. Leave empty to hide. |
+| Social proof line | Text |  | Sits above the heading with little faces and stars. Leave it empty to hide it. |
 | Sticker 1 | Text | Small batch |  |
 | Sticker 2 | Text | Ships in 24h |  |
 | Text | Text (long) | Small-batch pieces in colors that start conversations. Built for real life, shipped fast. |  |
@@ -261,6 +261,22 @@ Row of photo cards with a title and short text.
 | Colour | Choice | Paper (default), Accent 1, Accent 2, Accent 4 |  |
 
 
+## Featured product
+
+Shows off one product with its gallery, price, options and add to bag button. Videos and 3D models play right in the gallery, same as on the product page.
+
+**Settings**
+
+| Setting | Type | Default | Notes |
+| --- | --- | --- | --- |
+| Product | Product |  | Pick the product to feature |
+| Eyebrow | Text | Featured | The small label above the title |
+
+**Block: Description** shows the product description and has no settings.
+
+**Block: Custom Liquid** takes your own Liquid or HTML.
+
+
 ## Testimonials
 
 Customer quotes with an overall star score. Avatars show the reviewer’s initials.
@@ -269,9 +285,11 @@ Customer quotes with an overall star score. Avatars show the reviewer’s initia
 
 | Setting | Type | Default | Notes |
 | --- | --- | --- | --- |
-| Overall rating | Text | 4.9 |  |
-| Rating text | Text | from 12,000+ reviews |  |
+| Overall rating | Text |  | Use your real average. Leave it empty to hide it. |
+| Rating text | Text |  |  |
 | Heading | Text | Loved [loudly] |  |
+
+Only put in ratings and review counts that real reviews can back up.
 
 **Block: Review**
 
@@ -353,6 +371,17 @@ Row of reassurance points, shown in the footer area on every page.
 | --- | --- | --- | --- |
 | Icon | Choice | Truck (default), Return, Lock, Leaf, Star, Spark |  |
 |  | Text | Text | Free shipping over $75 |
+
+
+## Custom Liquid
+
+Drop your own Liquid or HTML anywhere on a page. App snippets work here too.
+
+**Settings**
+
+| Setting | Type | Default | Notes |
+| --- | --- | --- | --- |
+| Custom Liquid | Liquid |  | Where your code goes |
 
 
 ## Footer

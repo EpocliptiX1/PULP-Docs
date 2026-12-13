@@ -32,4 +32,14 @@ Work through this list in order.
 - **Highlighted words:** in most heading fields, wrap words in [square brackets] to highlight them in the accent colour, for example `Fresh off [the rack]`.
 - **Sample content:** a section whose collection or photo is not chosen yet shows tidy sample content, so you can see the layout while you build.
 
+## Changing theme text and languages
+
+All the fixed text in Blare lives in one language file. That covers button labels, cart messages, form labels and the rest. You can reword any of it, no code needed.
+
+1. In your Shopify admin, open **Online Store → Themes**.
+2. Click the three dots next to Blare and pick **Edit default theme content**.
+3. Search for the words you want to change, then type your own.
+
+Selling in other languages too? Add them under **Settings → Languages** and translate them with **Translate & Adapt**, Shopify's free app. Once you sell in more than one country or language, Blare puts a country and language picker in the footer.
+
 Related: [Theme settings](02-theme-settings.md) · [Sections reference](03-sections-reference.md)
