@@ -411,4 +411,4 @@ Slide-out bag with free-shipping progress bar and an upsell row. No settings of 
 
 ---
 
-Related: [Theme settings](C:\C:\Users\Damir\Downloads\shopify\docs\02-theme-settings.md) · [Page templates](C:\C:\Users\Damir\Downloads\shopify\docs\04-page-templates.md) · [Images](C:\C:\Users\Damir\Downloads\shopify\docs\06-images-and-swatches.md)
+Related: [Theme settings](02-theme-settings.md) · [Page templates](04-page-templates.md) · [Images](06-images-and-swatches.md)

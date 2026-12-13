@@ -199,4 +199,4 @@ All your collections on one page, now with page numbers.
 
 ---
 
-Related: [Sections reference](03-sections-reference.md) · [Colour swatches and images](06-images-and-swatches.md) · [FAQ](08-faq.md)
+Related: [Sections reference](03-sections-reference.md) · [Colour swatches and images](06-images-and-swatches.md) · [FAQ](07-faq.md)
