@@ -46,6 +46,14 @@ Both fonts now come from Shopify's font library, so they load fast. Bold and ita
 | "Add a little extra" collection | Collection | | Small, cheap add-ons shown in the bag. Items already in the bag are skipped. |
 | Add-on heading | Text | Add a little extra | |
 
+## Product cards
+
+| Setting | Type | Default | Notes |
+|---|---|---|---|
+| Show quick view button | On/off | On | Adds an eye button to product cards |
+
+Quick view opens the product in a popup, so shoppers can see the photos, pick options and add to bag without leaving the page. There's a link to the full product page in the popup too. On desktop the button shows when you hover over a card. On phones it's always visible.
+
 ## Images
 
 | Setting | Type | Default | Notes |

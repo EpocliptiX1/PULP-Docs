@@ -12,6 +12,9 @@
 8. A text colour for each accent
 9. All theme text can be reworded or translated
 10. Accessibility fixes for headings, frame titles and text contrast
+11. A mega menu for the desktop header, with optional images
+12. Full screen image zoom on the product page
+13. Quick view on product cards
 
 ## 1.0.0
 

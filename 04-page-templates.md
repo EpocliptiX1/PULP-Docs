@@ -23,6 +23,14 @@ The product page, with its gallery, options, add to bag button and everything ar
 
 The page is now built entirely from blocks, so you can add, remove and drag every part around. The old section settings moved into the blocks below. Apps can add their own blocks here too.
 
+**Section setting**
+
+| Setting | Type | Default | Notes |
+|---|---|---|---|
+| Show image zoom | On/off | On | Opens product photos full screen |
+
+With image zoom on, each photo gets a small plus button. Shoppers tap it, or click the photo on desktop, to open the photos full screen. Tapping a photo zooms in and tapping again zooms out. The arrow buttons and arrow keys move between photos, and Escape closes the viewer.
+
 **Title, Price, Variant picker and Pickup availability** have no settings. Title shows the product name. Price shows the price, a sale badge and a tax note when tax is included. Variant picker shows the option buttons and colour swatches. Pickup availability shows store pickup info when you offer local pickup.
 
 **Block: Vendor and rating**

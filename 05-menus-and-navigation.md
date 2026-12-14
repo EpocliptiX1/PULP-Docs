@@ -16,6 +16,20 @@ Blare supports **two levels of dropdown** (a dropdown, and a fly-out inside it):
 
 On phones the same menu opens as a full-screen menu, with the dropdown items shown as small pills under their parent.
 
+## Mega menu
+
+On desktop, a top-level item with a dropdown can open as one wide panel instead of a small dropdown. It's on by default. To switch, open the **Header** section and set **Desktop menu style** to **Mega menu** or **Dropdown**. Phones always use the full-screen menu.
+
+If the dropdown items have their own sub-items, each dropdown item becomes a column heading with its links under it. If not, the links show in two columns.
+
+You can add up to two images to a panel:
+
+1. In the **Header** section, click **Add block** and pick **Menu image**.
+2. In **Menu item**, type the exact title of the top-level item it belongs to, for example *Shop*.
+3. Pick an image, write a short heading and choose a link.
+
+If you leave the image empty, the theme uses one of your product photos. If you leave the link empty, the image links to the top-level item's page. The demo has two images under *Shop*.
+
 ## Footer menus
 
 The footer has up to **3 link lists**. In the **Footer** section, add a *Link list* block for each one and pick a menu.
